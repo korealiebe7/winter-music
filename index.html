@@ -6,22 +6,28 @@
   <meta name="theme-color" content="#142c36">
   <meta name="description" content="다섯 가지 겨울 음악을 감상하고 한국어와 영어 AI 음악 프롬프트를 탐색하는 겨울 음악 교실">
   <title>겨울 음악 교실 | Winter Listening Room</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <style>
+:root{color-scheme:light;--paper:#f6f4ed;--ink:#19333d;--muted:#687778;--line:#dce1da;--navy:#142c36;--green:#52756e;--accent:#a35b56;--white:#fffefa;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-synthesis:none}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.65;word-break:keep-all}button,a,audio{-webkit-tap-highlight-color:transparent}button{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}a{color:inherit}button:focus-visible,a:focus-visible,audio:focus-visible{outline:3px solid #c17a34;outline-offset:5px}button[hidden],[hidden]{display:none!important}.wrap{width:min(1240px,calc(100% - 96px));margin-inline:auto}.skip-link{position:fixed;top:10px;left:16px;z-index:20;transform:translateY(-160%);background:var(--white);padding:10px 20px;border:2px solid var(--ink);border-radius:6px}.skip-link:focus{transform:none}.site-header{height:102px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:18px;font-weight:750;letter-spacing:-.6px}.brand-mark{display:flex;align-items:center;gap:3px;width:29px;height:28px;transform:rotate(-8deg)}.brand-mark i{width:4px;height:12px;background:var(--green);border-radius:3px}.brand-mark i:nth-child(2){height:25px}.brand-mark i:nth-child(3){height:19px}.brand-mark i:nth-child(4){height:10px}.header-note{font-size:10px;letter-spacing:2.2px;color:var(--muted);font-weight:650}.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-block:66px 76px}.eyebrow{font-size:10px;line-height:1.5;letter-spacing:2px;font-weight:750;color:var(--green);margin:0 0 18px}.hero .eyebrow{display:flex;align-items:center;gap:9px}.hero .eyebrow>span{width:6px;height:6px;border-radius:50%;background:var(--green)}h1,h2,h3,h4,h5,p{margin-top:0}h1{font-size:clamp(38px,4.4vw,60px);font-weight:700;line-height:1.24;letter-spacing:-3.4px;margin-bottom:25px}h1>span{color:var(--accent)}.hero-description{font-size:14px;line-height:1.95;color:var(--muted);margin-bottom:30px}.hero-meta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.hero-meta span{font-size:9px;font-weight:700;letter-spacing:1.1px}.hero-meta span+span:before{content:"";display:inline-block;width:3px;height:3px;background:#9ba7a2;vertical-align:middle;margin-right:12px;border-radius:50%}.hero-art{height:326px;position:relative;overflow:hidden;border-radius:7px;background:var(--navy);isolation:isolate;box-shadow:0 20px 45px -35px #142c3680}.hero-art:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 0%,#9fbfb622,transparent 60%);z-index:-1}.orbit{position:absolute;border:1px solid #d7e7db24;border-radius:50%;width:410px;height:410px;right:-145px;top:-100px;transform:rotate(-20deg)}.orbit-two{width:485px;height:485px;right:-183px;top:-137px}.art-disc{width:252px;height:252px;border:1px solid #d5e5d53b;border-radius:50%;position:absolute;right:-47px;bottom:-51px;background:repeating-radial-gradient(circle at center,transparent 0,transparent 6px,#aecabc15 7px,transparent 8px),radial-gradient(circle,#3e625d,#233f46 65%);box-shadow:0 0 0 12px #c1dbcc06}.disc-center{position:absolute;inset:86px;border-radius:50%;background:#d8c4a0;border:1px solid #f2e0b3}.disc-center:after{content:"";position:absolute;inset:34px;border-radius:50%;background:var(--navy)}.art-label{position:absolute;inset:34px auto auto 34px;display:flex;flex-direction:column;gap:20px}.art-label>span{font-size:8px;letter-spacing:2px;color:#b2c5c2}.art-label strong{font-size:29px;line-height:1.45;letter-spacing:-1.2px;color:#f2f0e3;font-weight:500}.art-label>span:last-child{margin-top:30px;color:#9eaea9;font-size:8px}.art-spark{position:absolute;width:22px;height:22px}.art-spark:before,.art-spark:after{content:"";position:absolute;background:#e3d2ad;border-radius:50%}.art-spark:before{width:1px;height:100%;left:50%}.art-spark:after{height:1px;width:100%;top:50%}.spark-one{top:37px;right:77px;transform:rotate(10deg)}.spark-two{top:103px;right:129px;width:12px;height:12px;transform:rotate(10deg)}.art-dot{position:absolute;width:3px;height:3px;background:#c9dac9;border-radius:50%}.dot-one{top:70px;right:44px}.dot-two{top:160px;right:69px}.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}.section-heading .eyebrow{margin-bottom:9px}h2{font-size:24px;letter-spacing:-1.2px;line-height:1.45;font-weight:700;margin-bottom:0}.section-heading>p{font-size:12px;color:var(--muted);margin:0 0 4px}.classroom-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}.playlist-panel{background:#eeeee6;border:1px solid var(--line);border-radius:9px;overflow:hidden}.panel-heading{display:flex;align-items:center;justify-content:space-between;padding:23px 24px 20px;border-bottom:1px solid #dbe0d6;gap:10px}.panel-heading h3{font-size:13px;margin:0;font-weight:650}.panel-heading>span{font-size:10px;letter-spacing:1px;color:var(--muted)}.track-list{list-style:none;margin:0;padding:10px}.track-list li+li{margin-top:6px}.track-button{width:100%;position:relative;display:grid;grid-template-columns:43px 1fr 24px;gap:15px;align-items:center;border:1px solid transparent;border-radius:6px;padding:17px 13px;text-align:left;background:transparent;color:var(--ink);transition:background .18s,border-color .18s,box-shadow .18s;min-height:92px}.track-button:hover{background:#fffefa99}.track-button[aria-pressed="true"]{background:var(--white);border-color:#becdc1;box-shadow:0 3px 12px #19333d07}.track-button[aria-pressed="true"]:before{content:"";position:absolute;left:-1px;top:23px;bottom:23px;width:3px;background:var(--green);border-radius:0 3px 3px 0}.track-number{display:grid;place-items:center;width:43px;height:47px;border-radius:4px;background:#d8ddd3;color:#4b665c;font-size:12px;font-weight:650;letter-spacing:1px}.track-button[data-theme="berry"] .track-number{background:#eadbd5;color:#8b5148}.track-button[data-theme="amber"] .track-number{background:#e7e0cd;color:#816b40}.track-button[data-theme="ice"] .track-number{background:#dce4e6;color:#4c707c}.track-button[data-theme="sage"] .track-number{background:#dce3d5;color:#55704c}.track-button[data-theme="rose"] .track-number{background:#e9dddd;color:#8b5b65}.track-text{display:flex;flex-direction:column;min-width:0}.track-title{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:500;line-height:1.4;letter-spacing:-.2px;overflow-wrap:anywhere}.track-subtitle{font-size:10px;line-height:1.5;color:var(--muted);margin-top:5px}.track-state{display:grid;place-items:center;width:24px;color:#839189}.track-state svg{width:16px;height:16px}.track-button[aria-pressed="true"] .track-state{color:var(--green)}.track-state .playing-bars{display:flex;align-items:center;gap:2px;height:18px}.playing-bars i{display:block;width:2px;height:10px;background:currentColor;border-radius:1px}.playing-bars i:nth-child(2){height:17px}.playing-bars i:nth-child(3){height:13px}.track-button.is-playing .playing-bars i{animation:pulse 1s ease-in-out infinite alternate}.track-button.is-playing .playing-bars i:nth-child(2){animation-delay:.25s}.track-button.is-playing .playing-bars i:nth-child(3){animation-delay:.5s}@keyframes pulse{to{transform:scaleY(.4)}}.listening-tip{margin:17px 24px 26px;padding-top:20px;border-top:1px solid #d4dcd1}.tip-label{font-size:9px;letter-spacing:1.7px;color:var(--green);font-weight:750}.listening-tip p{font-size:12px;line-height:1.95;color:var(--muted);margin:8px 0 0}.load-status{font-size:13px;margin:14px 24px 22px;color:var(--muted)}.load-status:empty{display:none}.playlist-panel>.text-button{margin:0 24px 20px}.player-panel{padding:28px;background:var(--white);border:1px solid var(--line);border-radius:9px;--album:#a35b56;--album-light:#f0ded6}.player-panel[data-theme="amber"]{--album:#a0824c;--album-light:#eee5cb}.player-panel[data-theme="ice"]{--album:#5a7e8c;--album-light:#dbe8ed}.player-panel[data-theme="sage"]{--album:#648167;--album-light:#e1e8d5}.player-panel[data-theme="rose"]{--album:#ad7883;--album-light:#efdedf}.player-topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.player-topline .eyebrow{margin:0;color:var(--muted);font-size:9px}.player-topline>span:last-child{font-size:10px;color:var(--muted);letter-spacing:1px}.current-heading{display:flex;align-items:center;gap:17px}.current-heading>div:last-child{min-width:0}.album-mini{flex-shrink:0;width:70px;height:78px;border-radius:4px;background:var(--album-light);display:grid;place-items:center;position:relative;overflow:hidden}.album-mini:before{content:"";position:absolute;width:85px;height:85px;border:1px solid var(--album);opacity:.2;border-radius:50%;right:-28px;top:-16px}.album-mini>span{width:42px;height:42px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0,transparent 4px,#fff4 5px,transparent 6px),var(--album);position:relative}.album-mini>span:after{content:"";position:absolute;inset:17px;background:var(--album-light);border-radius:50%}.now-korean{color:var(--album);font-size:11px;font-weight:600;margin-bottom:3px}#now-title{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:400;line-height:1.3;letter-spacing:-.6px;margin:0 0 7px;overflow-wrap:anywhere}.now-meta{font-size:10px;color:var(--muted);margin-bottom:0}.now-description{font-size:12px;color:var(--muted);line-height:1.9;margin:22px 0 16px}.audio-box{padding:15px 15px 10px;background:#f2f3ed;border:1px solid #e4e7de;border-radius:6px}audio{display:block;width:100%;height:42px;max-width:100%}.playback-status{font-size:10px;color:#596d68;margin:7px 3px 0;min-height:1.65em}.audio-path-note{font-size:10px;color:var(--muted);margin:6px 3px 2px;line-height:1.6;overflow-wrap:anywhere}.audio-path-note code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;background:#e8ebe2;color:var(--ink);padding:1px 5px;border-radius:3px}.audio-path-note a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.text-button{background:transparent;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;color:var(--green);font-size:12px}.audio-box .text-button{margin:8px 3px}.listen-for{border-left:2px solid #a8b9aa;padding-left:13px;margin:21px 0 26px}.listen-for>span{font-size:10px;font-weight:700;color:var(--green)}.listen-for p{font-size:11px;line-height:1.9;color:var(--muted);margin:5px 0 0}.prompt-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:24px;border-top:1px solid var(--line);margin-bottom:17px}.prompt-header .eyebrow{font-size:8px;letter-spacing:1.4px;margin-bottom:5px}.prompt-header h4{font-size:16px;letter-spacing:-.5px;margin:0}.small-pill{font-size:9px;background:#edf0e8;border:1px solid #dfe5d9;color:#586c59;border-radius:30px;padding:4px 8px;white-space:nowrap}.prompt-card{background:#f7f7f2;border:1px solid #e7e9e0;border-radius:6px;padding:15px 16px;margin-bottom:11px}.prompt-label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.prompt-label h5{font-size:11px;margin:0;font-weight:700}.prompt-label h5>span{font-size:8px;font-weight:500;letter-spacing:1px;color:var(--muted);margin-left:8px}.copy-button{font-size:10px;color:var(--green);background:var(--white);padding:5px 11px;border:1px solid #ccd7c8;border-radius:4px;line-height:1.5;min-width:48px;min-height:29px}.copy-button:hover:not(:disabled){background:#e9eee3;border-color:#9caf97}.prompt-card>p{font-size:11px;line-height:1.95;color:#536466;margin:0;overflow-wrap:anywhere;word-break:normal}.prompt-card>p[lang="ko"]{word-break:keep-all}.prompt-footnote{font-size:10px;color:var(--muted);line-height:1.8;margin:15px 0 0}.copy-status{font-size:11px;color:var(--green);margin:8px 0 0;min-height:1.65em}.practice{margin-top:70px;padding-top:32px;border-top:1px solid var(--line)}.practice .eyebrow{margin-bottom:8px}.practice h2{font-size:23px}.practice ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.practice li{display:flex;gap:16px}.practice li>span{font-size:11px;color:#85998e;border-top:1px solid #adbfb0;padding-top:6px;line-height:1.5}.practice h3{font-size:14px;margin:0 0 7px;font-weight:650}.practice li p{font-size:12px;color:var(--muted);line-height:1.85;margin-bottom:0}.rights{margin-top:64px;display:grid;grid-template-columns:.7fr 1.3fr;gap:65px;background:#e9ede5;border:1px solid #dce3d7;padding:32px 34px;border-radius:8px}.rights .eyebrow{font-size:8px;margin-bottom:12px}.rights h2{font-size:21px;line-height:1.6}.rights-heading>p:last-child{font-size:10px;color:var(--muted);margin:14px 0 0}.rights-content ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}.rights-content li{font-size:10px;line-height:1.95;color:#5c6c63;position:relative;padding-left:11px}.rights-content li:before{content:"";position:absolute;width:3px;height:3px;border-radius:50%;top:9px;left:0;background:#83987b}.rights-content strong{font-weight:700;color:#425c4b}.site-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-block:26px;margin-top:58px;color:var(--muted)}.site-footer>span:first-child{font-size:12px;font-weight:700;color:var(--ink)}.site-footer p{font-size:10px;margin:0}.site-footer>span:last-child{font-size:8px;letter-spacing:1.5px}.noscript-note{background:#fff3d1;padding:20px;text-align:center;position:fixed;bottom:0;left:0;right:0;z-index:10;font-size:13px}.clipboard-fallback{position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0}
+@media(min-width:1450px){.hero{gap:90px}.hero-art{height:350px}.art-disc{width:280px;height:280px;right:-35px;bottom:-47px}.disc-center{inset:96px}.disc-center:after{inset:38px}.art-label{inset:40px auto auto 40px}.art-label strong{font-size:32px}}
+@media(max-width:1050px){.wrap{width:calc(100% - 64px)}.hero{gap:36px;padding-block:46px 55px}h1{font-size:46px}.hero-art{height:310px}.hero-description{font-size:12px}.classroom-grid{grid-template-columns:.9fr 1.1fr;gap:18px}.track-button{grid-template-columns:34px 1fr 16px;gap:10px;padding:17px 10px}.track-number{width:34px;height:43px}.track-title{font-size:14px}.track-subtitle{font-size:9px}.panel-heading{padding-inline:20px}.panel-heading h3{font-size:12px}.player-panel{padding:22px}#now-title{font-size:21px}.album-mini{width:57px;height:68px}.current-heading{gap:13px}.rights{gap:30px}.small-pill{font-size:8px}}
+@media(max-width:760px){.wrap{width:calc(100% - 40px)}.site-header{height:78px}.brand{font-size:16px}.header-note{font-size:8px;letter-spacing:1px}.hero{grid-template-columns:1fr 0.85fr;gap:22px;padding-block:37px 43px}h1{font-size:38px;letter-spacing:-2.6px}.hero .eyebrow{font-size:8px;letter-spacing:1.4px;margin-bottom:17px}.hero-description{font-size:11px;line-height:1.9;margin-bottom:22px}.hero-meta{gap:7px}.hero-meta span{font-size:7px;letter-spacing:.5px}.hero-meta span+span:before{margin-right:7px}.hero-art{height:282px}.art-label{inset:25px auto auto 22px;gap:17px}.art-label strong{font-size:23px}.art-label>span{font-size:6px;letter-spacing:1px}.art-label>span:last-child{margin-top:38px;font-size:6px}.art-disc{width:206px;height:206px;right:-91px;bottom:-42px}.disc-center{inset:70px}.disc-center:after{inset:28px}.spark-one{right:25px;top:34px;width:16px;height:16px}.spark-two{right:42px;top:72px;width:8px;height:8px}.dot-one,.dot-two{display:none}.section-heading{align-items:start;gap:12px;margin-bottom:20px}.section-heading h2{font-size:21px}.section-heading .eyebrow{font-size:8px;letter-spacing:1.4px}.section-heading>p{font-size:10px;max-width:130px;padding-top:23px}.classroom-grid{grid-template-columns:1fr}.panel-heading{padding:20px}.track-list{display:grid;grid-template-columns:1fr;gap:4px}.track-list li+li{margin:0}.track-button{grid-template-columns:40px 1fr 24px;gap:15px;min-height:80px;padding:13px}.track-title{font-size:17px}.track-subtitle{font-size:10px}.track-number{width:40px;height:44px}.listening-tip{margin:14px 23px 20px;padding-top:15px}.listening-tip p{font-size:11px}.player-panel{padding:25px}.album-mini{width:65px;height:73px}#now-title{font-size:25px}.prompt-card>p{font-size:12px}.prompt-footnote{font-size:11px}.practice{margin-top:45px;padding-top:27px}.practice h2{font-size:22px}.practice ol{gap:20px}.practice li{gap:10px}.practice h3{font-size:12px}.practice li p{font-size:11px}.rights{margin-top:42px;grid-template-columns:1fr;gap:23px;padding:26px}.rights h2 br{display:none}.rights h2{font-size:20px}.rights-heading>p:last-child{margin-top:8px}.rights-content li{font-size:11px}.site-footer{margin-top:38px;flex-wrap:wrap;gap:10px;padding-block:22px}.site-footer p{order:3;width:100%;font-size:10px}.site-footer>span:last-child{font-size:7px}}
+@media(max-width:480px){.header-note{max-width:105px;line-height:1.7;text-align:right;font-size:7px}.hero{grid-template-columns:1fr;gap:27px;padding-top:32px;padding-bottom:37px}h1{font-size:45px;line-height:1.2;margin-bottom:21px}.hero-description{font-size:12px}.hero .eyebrow{font-size:9px}.hero-meta span{font-size:8px}.hero-art{height:184px}.art-label{inset:23px auto auto 25px;gap:10px}.art-label strong{font-size:23px;line-height:1.25}.art-label>span{font-size:7px}.art-label>span:last-child{margin-top:6px;font-size:6px}.art-disc{width:211px;height:211px;right:-31px;bottom:-70px}.disc-center{inset:72px}.disc-center:after{inset:28px}.spark-one{right:53px;top:27px}.spark-two{right:102px;top:54px}.orbit{right:-140px;top:-194px}.orbit-two{right:-178px;top:-231px}.section-heading{display:block}.section-heading>p{max-width:none;padding-top:9px;font-size:11px}.section-heading h2{font-size:22px}.player-panel{padding:21px}.now-korean{font-size:11px}#now-title{font-size:22px}.now-meta{font-size:9px}.now-description{font-size:12px}.audio-box{padding:10px 9px}.prompt-header{gap:8px}.small-pill{font-size:8px;padding:4px 6px}.prompt-card{padding:14px}.prompt-card>p{font-size:11px}.practice ol{grid-template-columns:1fr;gap:21px;margin-top:24px}.practice li{gap:16px}.practice li>span{font-size:11px}.practice h3{font-size:14px}.practice li p{font-size:12px}.practice li br{display:none}.rights{padding:24px 22px}.rights h2{font-size:20px}.rights h2 br{display:block}.rights-content li{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+  </style>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#classroom">음악 감상으로 건너뛰기</a>
   <header class="site-header wrap">
-    <a class="brand" href="./index.html" aria-label="겨울 음악 교실 처음으로"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>겨울 음악 교실</a>
+    <a class="brand" href="#top" aria-label="겨울 음악 교실 처음으로"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>겨울 음악 교실</a>
     <span class="header-note">A LITTLE SOUND, A WARMER WINTER</span>
   </header>
   <main>
     <section class="hero wrap" aria-labelledby="page-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span aria-hidden="true"></span> WINTER LISTENING ROOM</p>
+        <p class="eyebrow"><span aria-hidden="true"></span> WINTER LISTENING ROOM · 겨울에 듣기 좋은 음악</p>
         <h1 id="page-title">겨울을 듣는<br>다섯 가지 방법<span>.</span></h1>
         <p class="hero-description">같은 겨울도, 다른 소리가 됩니다.<br>음악을 듣고 소리를 발견하며 나만의 프롬프트를 만들어 보세요.</p>
-        <div class="hero-meta"><span>05 TRACKS</span><span>INSTRUMENTAL</span><span>LISTEN & CREATE</span></div>
+        <div class="hero-meta"><span>05 TRACKS</span><span>INSTRUMENTAL</span><span>LISTEN &amp; CREATE</span></div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
@@ -31,7 +37,7 @@
       </div>
     </section>
     <section id="classroom" class="classroom wrap" aria-labelledby="collection-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / LISTEN & EXPLORE</p><h2 id="collection-title">오늘의 겨울 플레이리스트</h2></div><p>곡을 선택하면 재생이 시작됩니다.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">01 / LISTEN &amp; EXPLORE</p><h2 id="collection-title">오늘의 겨울 플레이리스트</h2></div><p>곡을 선택하면 재생이 시작됩니다.</p></div>
       <div class="classroom-grid">
         <section class="playlist-panel" aria-labelledby="playlist-title">
           <div class="panel-heading"><h3 id="playlist-title">다섯 곡, 다섯 가지 분위기</h3><span>01 - 05</span></div>
@@ -44,7 +50,12 @@
           <div class="player-topline"><span class="eyebrow">NOW SELECTED</span><span id="track-position">01 / 05</span></div>
           <div class="current-heading"><div class="album-mini" aria-hidden="true"><span></span></div><div><p id="now-korean" class="now-korean">겨울의 첫 소리를 기다리며</p><h3 id="now-title">음악을 불러오는 중</h3><p id="now-meta" class="now-meta">다섯 가지 겨울의 분위기</p></div></div>
           <p id="now-description" class="now-description">목록이 준비되면 원하는 곡을 선택해 주세요.</p>
-          <div class="audio-box"><audio id="music-player" controls preload="metadata" aria-label="선택한 겨울 음악 재생">이 브라우저는 오디오 재생을 지원하지 않습니다.</audio><p id="playback-status" class="playback-status" role="status" aria-live="polite">아직 재생하지 않았습니다.</p><button type="button" id="retry-audio" class="text-button" hidden>선택한 곡 다시 불러오기</button></div>
+          <div class="audio-box">
+            <audio id="music-player" controls preload="metadata" aria-label="선택한 겨울 음악 재생">이 브라우저는 오디오 재생을 지원하지 않습니다.</audio>
+            <p id="playback-status" class="playback-status" role="status" aria-live="polite">아직 재생하지 않았습니다.</p>
+            <p id="audio-path-note" class="audio-path-note"></p>
+            <button type="button" id="retry-audio" class="text-button" hidden>선택한 곡 다시 불러오기</button>
+          </div>
           <div class="listen-for"><span>귀 기울여 볼 소리</span><p id="listen-for">음악 속 악기와 리듬을 발견해 보세요.</p></div>
           <div class="prompt-header"><div><p class="eyebrow">FROM SOUND TO WORDS</p><h4>이 음악의 프롬프트</h4></div><span class="small-pill">보컬 없는 연주곡</span></div>
           <div class="prompt-card"><div class="prompt-label"><h5>한국어 <span lang="en">KOREAN</span></h5><button type="button" class="copy-button" id="copy-ko" disabled aria-label="한국어 프롬프트 복사">복사</button></div><p id="prompt-ko" lang="ko">프롬프트를 불러오고 있습니다.</p></div>
@@ -59,5 +70,382 @@
   </main>
   <footer class="site-footer wrap"><span>겨울 음악 교실</span><p>작은 소리에 귀 기울이는, 따뜻한 음악 시간.</p><span>WINTER LISTENING ROOM</span></footer>
   <noscript><div class="noscript-note">이 교실의 곡 선택과 프롬프트 복사에는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 허용한 후 다시 열어 주세요.</div></noscript>
+
+  <script>
+'use strict';
+
+(() => {
+  const REPO_URL = 'https://github.com/korealiebe7/winter-music';
+  const UPLOADED_FILES = new Set([
+    './01_peppermint_parade.mp4',
+    './02_frost_kissed_windowpane.mp4',
+    './03_lantern_on_the_frozen_path.mp4',
+    './04_winter_porch_light.mp4',
+    './05_cocoa_and_falling_snow.mp4'
+  ]);
+
+  const TRACKS_DATA = [
+    {
+      "id": "peppermint-parade",
+      "number": "01",
+      "title": "Peppermint Parade",
+      "koreanTitle": "페퍼민트 퍼레이드",
+      "genre": "홀리데이 팝",
+      "mood": "경쾌하고 반짝이는 겨울",
+      "tempo": "120 BPM",
+      "color": "berry",
+      "file": "./01_peppermint_parade.mp4",
+      "description": "밝은 피아노와 통통 튀는 베이스, 썰매 방울이 어우러진 즐거운 겨울 퍼레이드입니다.",
+      "listenFor": "썰매 방울과 피치카토 현악기가 리듬을 어떻게 더 가볍게 만드는지 들어 보세요.",
+      "promptKo": "연주곡, 경쾌한 홀리데이 팝, 즐거운 크리스마스 분위기, 썰매 방울, 밝은 피아노, 피치카토 현악기, 명랑한 브라스, 통통 튀는 베이스라인, 축제 분위기, 장조, 120 BPM, 상업용 배경음악, 보컬 없음.",
+      "promptEn": "Instrumental, upbeat holiday pop, joyful Christmas mood, sleigh bells, bright piano, pizzicato strings, cheerful brass, bouncy bassline, festive atmosphere, major key, 120 BPM, commercial background music, no vocals."
+    },
+    {
+      "id": "frost-kissed-windowpane",
+      "number": "02",
+      "title": "Frost-Kissed Windowpane",
+      "koreanTitle": "서리 내려앉은 창가",
+      "genre": "윈터 재즈",
+      "mood": "벽난로 옆의 따뜻한 쉼",
+      "tempo": "Swing",
+      "color": "amber",
+      "file": "./02_frost_kissed_windowpane.mp4",
+      "description": "따뜻한 어쿠스틱 피아노와 부드러운 색소폰으로 창가의 포근한 겨울을 그립니다.",
+      "listenFor": "브러시 드럼의 질감과 업라이트 베이스의 스윙 리듬에 귀를 기울여 보세요.",
+      "promptKo": "연주곡, 포근한 겨울 재즈, 따뜻한 어쿠스틱 피아노, 업라이트 베이스, 브러시 드럼, 은은한 썰매 방울, 부드러운 색소폰, 벽난로 분위기, 스윙 리듬, 편안한 홀리데이 배경음악, 향수를 불러일으키는 느낌, 보컬 없음.",
+      "promptEn": "Instrumental, cozy winter jazz, warm acoustic piano, upright bass, brushed drums, subtle sleigh bells, soft saxophone, fireplace atmosphere, swing rhythm, relaxing holiday BGM, nostalgic, no vocals."
+    },
+    {
+      "id": "lantern-on-the-frozen-path",
+      "number": "03",
+      "title": "Lantern on the Frozen Path",
+      "koreanTitle": "얼어붙은 길 위의 등불",
+      "genre": "윈터 오케스트라",
+      "mood": "눈송이 사이로 번지는 마법",
+      "tempo": "Cinematic",
+      "color": "ice",
+      "file": "./03_lantern_on_the_frozen_path.mp4",
+      "description": "첼레스타의 빛나는 소리와 풍성한 현악기가 한 편의 겨울 영화 같은 장면을 만듭니다.",
+      "listenFor": "글로켄슈필과 차임의 반짝임, 현악기와 프렌치 호른의 따뜻함을 비교해 보세요.",
+      "promptKo": "연주곡, 마법 같은 겨울 오케스트라 음악, 첼레스타, 글로켄슈필, 웅장하게 펼쳐지는 현악기, 프렌치 호른, 차임, 눈송이가 흩날리는 분위기, 마음을 따뜻하게 하는 느낌, 영화 같은 홀리데이 스코어, 풍성한 편곡, 보컬 없음.",
+      "promptEn": "Instrumental, magical winter orchestral, celesta, glockenspiel, sweeping strings, French horn, chimes, snowflakes atmosphere, heartwarming, cinematic holiday score, lush arrangement, no vocals."
+    },
+    {
+      "id": "winter-porch-light",
+      "number": "04",
+      "title": "Winter Porch Light",
+      "koreanTitle": "겨울 현관의 불빛",
+      "genre": "윈터 로파이",
+      "mood": "느긋하게 머무는 눈 오는 날",
+      "tempo": "80 BPM",
+      "color": "sage",
+      "file": "./04_winter_porch_light.mp4",
+      "description": "따뜻한 로즈 일렉트릭 피아노와 부드러운 비닐 잡음이 차분한 겨울의 여백을 채웁니다.",
+      "listenFor": "느린 비트 위에서 뮤트 트럼펫과 작은 썰매 방울이 만드는 공간을 느껴 보세요.",
+      "promptKo": "연주곡, 겨울 로파이 힙합, 차분한 홀리데이 비트, 따뜻한 로즈 일렉트릭 피아노, 부드러운 비닐 잡음, 잔잔한 썰매 방울, 뮤트 트럼펫, 눈 오는 날의 편안한 분위기, 80 BPM, 반복 재생에 적합한 배경음악, 보컬 없음.",
+      "promptEn": "Instrumental, winter lo-fi hip hop, chill holiday beats, warm Rhodes electric piano, soft vinyl crackle, gentle sleigh bells, muted trumpet, relaxing snow day vibe, 80 BPM, loopable background music, no vocals."
+    },
+    {
+      "id": "cocoa-and-falling-snow",
+      "number": "05",
+      "title": "Cocoa and Falling Snow",
+      "koreanTitle": "코코아와 내리는 눈",
+      "genre": "어쿠스틱 · 오르골",
+      "mood": "작고 사랑스러운 겨울 인사",
+      "tempo": "Playful",
+      "color": "rose",
+      "file": "./05_cocoa_and_falling_snow.mp4",
+      "description": "우쿨렐레와 오르골 멜로디, 가벼운 손뼉 소리가 동화처럼 사랑스러운 순간을 전합니다.",
+      "listenFor": "우쿨렐레와 글로켄슈필, 오르골의 음색을 구별하며 들어 보세요.",
+      "promptKo": "연주곡, 귀여운 겨울 어쿠스틱 음악, 우쿨렐레, 글로켄슈필, 오르골 멜로디, 손뼉 소리, 가벼운 썰매 방울, 장난스러운 느낌, 행복한 홀리데이 분위기, 밝고 순수한 느낌, 짧은 배경음악, 보컬 없음.",
+      "promptEn": "Instrumental, cute winter acoustic, ukulele, glockenspiel, music box melody, handclaps, light sleigh bells, playful, happy holiday spirit, bright and innocent, short BGM, no vocals."
+    }
+  ];
+
+  const byId = (id) => document.getElementById(id);
+  const audio = byId('music-player');
+  const list = byId('track-list');
+  const panel = document.querySelector('.player-panel');
+  const loadStatus = byId('load-status');
+  const playbackStatus = byId('playback-status');
+  const audioPathNote = byId('audio-path-note');
+  const copyStatus = byId('copy-status');
+  const retryLoad = byId('retry-load');
+  const retryAudio = byId('retry-audio');
+  const copyKo = byId('copy-ko');
+  const copyEn = byId('copy-en');
+  let tracks = [];
+  let selectedIndex = -1;
+  let copyTimer;
+  let selectionVersion = 0;
+
+  function setPlayback(message) {
+    playbackStatus.textContent = message;
+  }
+
+  function renderAudioPathNote(track) {
+    audioPathNote.replaceChildren();
+    const label = document.createTextNode('원본 음원 경로: ');
+    const code = document.createElement('code');
+    code.textContent = track.file;
+    audioPathNote.append(label, code);
+
+    const isUploaded = UPLOADED_FILES.has(track.file);
+    const sep = document.createTextNode(' · ');
+    audioPathNote.append(sep);
+
+    if (isUploaded) {
+      const link = document.createElement('a');
+      link.href = REPO_URL + '/blob/main/' + track.file.slice(2);
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = 'GitHub 저장소에서 파일 확인';
+      const tail = document.createTextNode(' (저장소의 원본 MP4 파일)');
+      audioPathNote.append(link, tail);
+    } else {
+      const pending = document.createTextNode('아직 GitHub 저장소(main)에 업로드되지 않은 MP4 파일입니다.');
+      audioPathNote.append(pending);
+    }
+  }
+
+  function getMissingOrPreviewNotice(track) {
+    if (!UPLOADED_FILES.has(track.file)) {
+      return '이 곡의 MP4 파일(' + track.file + ')은 아직 GitHub 저장소에 업로드되지 않았습니다. 파일이 업로드되면 저장소 및 로컬 서버에서 재생할 수 있습니다.';
+    }
+    return '음원 파일(' + track.file + ')을 재생할 수 없습니다. 연결 상태를 확인한 뒤 다시 불러오거나 다른 브라우저에서 시도해 주세요.';
+  }
+
+  function updateTrackStates() {
+    list.querySelectorAll('.track-button').forEach((button, index) => {
+      const selected = index === selectedIndex;
+      button.setAttribute('aria-pressed', String(selected));
+      button.classList.toggle('is-playing', selected && !audio.paused && !audio.ended);
+      const state = button.querySelector('.track-state');
+      state.innerHTML = selected
+        ? '<span class="playing-bars"><i></i><i></i><i></i></span>'
+        : '<svg viewBox="0 0 20 20" fill="none"><path d="M7 4.5 15 10l-8 5.5z" fill="currentColor"/></svg>';
+      button.setAttribute('aria-label', tracks[index].koreanTitle + ', ' + tracks[index].title + (selected ? ', 선택됨. 다시 재생' : ', 재생'));
+    });
+  }
+
+  async function playSelected() {
+    const version = selectionVersion;
+    try {
+      await audio.play();
+      if (version !== selectionVersion) return;
+      retryAudio.hidden = true;
+    } catch (error) {
+      if (version !== selectionVersion || error.name === 'AbortError') return;
+      if (error.name === 'NotAllowedError') {
+        setPlayback('브라우저가 재생을 보류했습니다. 오디오의 재생 버튼을 눌러 주세요.');
+      } else {
+        setPlayback(getMissingOrPreviewNotice(tracks[selectedIndex]));
+        retryAudio.hidden = false;
+      }
+      updateTrackStates();
+    }
+  }
+
+  function selectTrack(index, shouldPlay) {
+    if (!tracks[index]) return;
+    const track = tracks[index];
+    const changed = selectedIndex !== index;
+    selectedIndex = index;
+    if (changed) {
+      selectionVersion += 1;
+      audio.pause();
+      panel.dataset.theme = track.color;
+      byId('track-position').textContent = track.number + ' / ' + String(tracks.length).padStart(2, '0');
+      byId('now-korean').textContent = track.koreanTitle;
+      byId('now-title').textContent = track.title;
+      byId('now-meta').textContent = track.genre + ' · ' + track.tempo;
+      byId('now-description').textContent = track.description;
+      byId('listen-for').textContent = track.listenFor;
+      byId('prompt-ko').textContent = track.promptKo;
+      byId('prompt-en').textContent = track.promptEn;
+      audio.setAttribute('aria-label', track.koreanTitle + ' 오디오 재생');
+      audio.src = track.file;
+      audio.load();
+      renderAudioPathNote(track);
+      copyStatus.textContent = '';
+      clearTimeout(copyTimer);
+      copyKo.textContent = '복사';
+      copyEn.textContent = '복사';
+      retryAudio.hidden = true;
+      setPlayback(shouldPlay ? '음악을 불러오고 있습니다.' : '준비 중입니다. 곡이나 오디오의 재생 버튼을 눌러 주세요.');
+    } else if (shouldPlay && audio.ended) {
+      audio.currentTime = 0;
+    }
+    copyKo.disabled = false;
+    copyEn.disabled = false;
+    updateTrackStates();
+    if (shouldPlay) void playSelected();
+  }
+
+  function renderTracks() {
+    list.replaceChildren();
+    tracks.forEach((track, index) => {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'track-button';
+      button.dataset.theme = track.color;
+      button.setAttribute('aria-pressed', 'false');
+      button.setAttribute('aria-controls', 'music-player');
+      const number = document.createElement('span');
+      number.className = 'track-number';
+      number.textContent = track.number;
+      number.setAttribute('aria-hidden', 'true');
+      const text = document.createElement('span');
+      text.className = 'track-text';
+      const title = document.createElement('span');
+      title.className = 'track-title';
+      title.lang = 'en';
+      title.textContent = track.title;
+      const subtitle = document.createElement('span');
+      subtitle.className = 'track-subtitle';
+      subtitle.textContent = track.genre + ' · ' + track.tempo;
+      const state = document.createElement('span');
+      state.className = 'track-state';
+      state.setAttribute('aria-hidden', 'true');
+      text.append(title, subtitle);
+      button.append(number, text, state);
+      button.addEventListener('click', () => selectTrack(index, true));
+      item.append(button);
+      list.append(item);
+    });
+  }
+
+  function loadTracks() {
+    retryLoad.hidden = true;
+    list.setAttribute('aria-busy', 'true');
+    loadStatus.textContent = '음악 목록을 불러오고 있습니다.';
+    try {
+      const data = TRACKS_DATA;
+      const fields = ['id', 'number', 'title', 'koreanTitle', 'genre', 'mood', 'tempo', 'color', 'file', 'description', 'listenFor', 'promptKo', 'promptEn'];
+      if (!Array.isArray(data) || data.length !== 5 || !data.every((track) =>
+        track && fields.every((key) => typeof track[key] === 'string' && track[key].trim()) &&
+        track.file.startsWith('./') && /^[a-z0-9_]+[.]mp4$/i.test(track.file.slice(2))
+      )) throw new Error('올바르지 않은 음악 목록');
+      tracks = data;
+      renderTracks();
+      loadStatus.textContent = '';
+      selectTrack(0, false);
+    } catch (error) {
+      loadStatus.textContent = '목록을 불러오지 못했습니다. 다시 시도해 주세요.';
+      byId('now-title').textContent = '음악 목록을 확인해 주세요';
+      byId('now-description').textContent = '목록을 다시 불러오면 음악과 프롬프트를 이용할 수 있습니다.';
+      setPlayback('음악 목록을 불러올 수 없습니다.');
+      retryLoad.hidden = false;
+      console.warn('겨울 음악 목록 로드 실패:', error.message);
+    } finally {
+      list.setAttribute('aria-busy', 'false');
+    }
+  }
+
+  function fallbackCopy(text) {
+    const previousFocus = document.activeElement;
+    const selection = window.getSelection();
+    const ranges = selection ? Array.from({ length: selection.rangeCount }, (_, i) => selection.getRangeAt(i).cloneRange()) : [];
+    const input = document.createElement('textarea');
+    input.value = text;
+    input.className = 'clipboard-fallback';
+    input.setAttribute('readonly', '');
+    input.setAttribute('aria-label', '복사할 프롬프트');
+    document.body.append(input);
+    let copied = false;
+    try {
+      input.focus({ preventScroll: true });
+      input.select();
+      input.setSelectionRange(0, text.length);
+      copied = document.execCommand('copy');
+    } finally {
+      input.remove();
+      if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus({ preventScroll: true });
+      if (selection) {
+        selection.removeAllRanges();
+        ranges.forEach((range) => selection.addRange(range));
+      }
+    }
+    if (!copied) throw new Error('복사 기능을 사용할 수 없습니다.');
+  }
+
+  async function copyPrompt(language) {
+    if (selectedIndex < 0) return;
+    const text = language === 'ko' ? tracks[selectedIndex].promptKo : tracks[selectedIndex].promptEn;
+    const label = language === 'ko' ? '한국어' : '영어';
+    const button = language === 'ko' ? copyKo : copyEn;
+    const version = selectionVersion;
+    clearTimeout(copyTimer);
+    copyStatus.textContent = '';
+    try {
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch (_) {
+          // Sandboxed iframes may block navigator.clipboard.writeText.
+        }
+      }
+      if (!copied) fallbackCopy(text);
+      if (version !== selectionVersion) return;
+      button.textContent = '복사 완료';
+      copyStatus.textContent = label + ' 프롬프트를 복사했습니다.';
+      copyTimer = setTimeout(() => {
+        copyKo.textContent = '복사';
+        copyEn.textContent = '복사';
+      }, 2400);
+    } catch (_) {
+      copyStatus.textContent = '자동 복사가 제한되었습니다. ' + label + ' 프롬프트 본문을 선택해 직접 복사해 주세요.';
+    }
+  }
+
+  audio.addEventListener('loadstart', () => {
+    if (selectedIndex >= 0) setPlayback('음악을 불러오고 있습니다.');
+  });
+  audio.addEventListener('loadedmetadata', () => {
+    if (audio.paused && !audio.error) setPlayback('재생 준비가 되었습니다. 곡이나 오디오의 재생 버튼을 눌러 주세요.');
+  });
+  audio.addEventListener('playing', () => {
+    setPlayback('재생 중 · ' + tracks[selectedIndex].koreanTitle);
+    retryAudio.hidden = true;
+    updateTrackStates();
+  });
+  audio.addEventListener('pause', () => {
+    if (selectedIndex >= 0 && !audio.ended && !audio.error) setPlayback('일시 정지 · 재생 버튼을 눌러 이어 들어 보세요.');
+    updateTrackStates();
+  });
+  audio.addEventListener('waiting', () => {
+    if (!audio.paused) setPlayback('음악을 버퍼링하고 있습니다. 잠시만 기다려 주세요.');
+  });
+  audio.addEventListener('stalled', () => {
+    if (!audio.paused) setPlayback('파일을 기다리고 있습니다. 연결 상태를 확인해 주세요.');
+  });
+  audio.addEventListener('ended', () => {
+    setPlayback('한 곡을 모두 들었습니다. 다른 겨울의 소리도 골라 보세요.');
+    updateTrackStates();
+  });
+  audio.addEventListener('error', () => {
+    if (selectedIndex < 0) return;
+    setPlayback(getMissingOrPreviewNotice(tracks[selectedIndex]));
+    retryAudio.hidden = false;
+    updateTrackStates();
+  });
+  retryAudio.addEventListener('click', () => {
+    if (selectedIndex < 0) return;
+    selectionVersion += 1;
+    retryAudio.hidden = true;
+    audio.src = tracks[selectedIndex].file;
+    audio.load();
+    setPlayback('음악을 다시 불러오고 있습니다.');
+    void playSelected();
+  });
+  retryLoad.addEventListener('click', loadTracks);
+  copyKo.addEventListener('click', () => void copyPrompt('ko'));
+  copyEn.addEventListener('click', () => void copyPrompt('en'));
+  loadTracks();
+})();
+  </script>
 </body>
 </html>
