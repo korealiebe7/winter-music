@@ -1,4 +1,4 @@
-# 겨울 음악 교실 | Winter Listening Room
+# Lyria4로 만들어 보는 겨울 음악 Class | Winter Listening Room
 
 겨울 음악 5곡을 듣고 한국어·영어 AI 음악 프롬프트를 복사하는 수강생용 웹페이지입니다.
 

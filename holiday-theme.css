@@ -74,3 +74,11 @@ audio{accent-color:#8c4245}
 @media(max-width:480px){h1{font-size:51.6px;letter-spacing:-2px}.track-title{font-size:16.8px}#now-title{font-size:24px}.hero-art{border-radius:10px}.prompt-card>p{font-size:13.8px}.art-label strong{line-height:1.3}.header-note{letter-spacing:.8px}}
 
 /* Typography enlarged to 120% of the warm Christmas baseline, including responsive sizes. */
+
+/* Full class title: keep the larger type readable on narrow screens. */
+.site-header{height:auto;min-height:102px;gap:24px;padding-block:22px}
+.brand{min-width:0;gap:12px;line-height:1.5}.brand-mark{flex-shrink:0}.brand-title{display:block;min-width:0;word-break:keep-all;overflow-wrap:break-word}
+.header-note{flex-shrink:0;max-width:260px;text-align:right;line-height:1.7}
+.site-footer>span:first-child{max-width:100%;line-height:1.7}
+@media(max-width:760px){.site-header{min-height:94px;gap:16px;padding-block:18px}.header-note{max-width:120px}}
+@media(max-width:480px){.site-header{flex-direction:column;align-items:flex-start;gap:8px;min-height:0;padding-block:18px}.brand{max-width:100%;letter-spacing:-.5px}.header-note{max-width:none;text-align:left;padding-left:41px;letter-spacing:1.1px}}
