@@ -4,7 +4,7 @@
 @font-face{font-family:"Paperlogy";src:url("./Paperlogy-7Bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap;}
 @font-face{font-family:"Paperlogy";src:url("./Paperlogy-8ExtraBold.woff2") format("woff2");font-style:normal;font-weight:800;font-display:swap;}
 /* Warm Christmas: ivory, mulled wine, antique gold and evergreen. */
-:root{--paper:#fbf4e9;--ink:#49352f;--muted:#7a655b;--line:#e6d7c7;--navy:#602e36;--green:#50624e;--accent:#8c4245;--white:#fffdf8;font-family:"Paperlogy","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-synthesis:none}
+:root{font-size:120%;--paper:#fbf4e9;--ink:#49352f;--muted:#7a655b;--line:#e6d7c7;--navy:#602e36;--green:#50624e;--accent:#8c4245;--white:#fffdf8;font-family:"Paperlogy","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-synthesis:none}
 body{background:radial-gradient(ellipse at 90% 0%,#e7ca9d25,transparent 38%),var(--paper);color:var(--ink)}
 button,a,input,textarea,select{font-family:inherit}
 button:focus-visible,a:focus-visible,audio:focus-visible{outline-color:#9b6a2f}
@@ -29,7 +29,7 @@ h1{font-weight:600;line-height:1.33;letter-spacing:-2.9px}h1>span{color:#a67c42}
 .art-spark:before,.art-spark:after{background:#f3d9a2}.art-dot{background:#d8b374}
 h2{font-weight:600;letter-spacing:-1px}
 .playlist-panel{background:#f3e9dc;border-color:#e2cfba;border-radius:12px}
-.panel-heading{border-bottom-color:#e4d2be}.panel-heading h3{font-weight:600;font-size:13px}
+.panel-heading{border-bottom-color:#e4d2be}.panel-heading h3{font-weight:600;font-size:15.6px}
 .track-button{border-radius:8px}.track-button:hover{background:#fffaf1c9}
 .track-button[aria-pressed="true"]{background:#fffdf8;border-color:#c5a37b;box-shadow:0 3px 14px #7a483a0c}
 .track-button[aria-pressed="true"]:before{background:#8b4147}
@@ -39,8 +39,8 @@ h2{font-weight:600;letter-spacing:-1px}
 .track-button[data-theme="ice"] .track-number{background:#dee0ce;color:#5d6547}
 .track-button[data-theme="sage"] .track-number{background:#dfe1d0;color:#526248}
 .track-button[data-theme="rose"] .track-number{background:#eddbd5;color:#8b4d52}
-.track-title{font-family:inherit;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:-.3px}
-.track-subtitle{font-size:10.5px;color:#806a5b}
+.track-title{font-family:inherit;font-size:16.8px;font-weight:500;line-height:1.6;letter-spacing:-.3px}
+.track-subtitle{font-size:12.6px;color:#806a5b}
 .track-state{color:#aa9178}.track-button[aria-pressed="true"] .track-state{color:#894349}
 .listening-tip{border-top-color:#dcc5ac}.tip-label{color:#8e7045;font-weight:600}
 .player-panel{background:#fffdf8;border-color:#e3d1bb;border-radius:12px;box-shadow:0 10px 35px -28px #82503830;--album:#8c4245;--album-light:#eed9d0}
@@ -49,9 +49,9 @@ h2{font-weight:600;letter-spacing:-1px}
 .player-panel[data-theme="sage"]{--album:#60704e;--album-light:#e3e7d3}
 .player-panel[data-theme="rose"]{--album:#a4615f;--album-light:#f1ded6}
 .player-topline .eyebrow{color:#8c725f}
-.now-korean{font-size:11.5px}
-#now-title{font-family:inherit;font-size:22px;font-weight:500;line-height:1.5;letter-spacing:-.7px}
-.now-description{font-size:12px;line-height:2}
+.now-korean{font-size:13.8px}
+#now-title{font-family:inherit;font-size:26.4px;font-weight:500;line-height:1.5;letter-spacing:-.7px}
+.now-description{font-size:14.4px;line-height:2}
 .audio-box{background:#f5ebdd;border-color:#e9d9c3;border-radius:8px}
 audio{accent-color:#8c4245}
 .playback-status{color:#765c49}.audio-path-note code{font-family:inherit;background:#ebdfcb;color:#654f40}
@@ -60,15 +60,17 @@ audio{accent-color:#8c4245}
 .prompt-header{border-top-color:#e6d7c7}.prompt-header .eyebrow{color:#8d6943}
 .small-pill{background:#eae9d9;border-color:#d7dac2;color:#566047;font-weight:500}
 .prompt-card{background:#faf3e8;border-color:#e9dcc9;border-radius:8px}
-.prompt-card>p{color:#735e50;font-size:12px;line-height:2}
+.prompt-card>p{color:#735e50;font-size:14.4px;line-height:2}
 .prompt-label h5{font-weight:600}.prompt-label h5>span{color:#8b7361}
-.copy-button{background:#fffdf8;color:#7f4144;border-color:#d4b6a4;border-radius:5px;font-size:11px;min-height:33px;padding:6px 12px}
+.copy-button{background:#fffdf8;color:#7f4144;border-color:#d4b6a4;border-radius:5px;font-size:13.2px;min-height:33px;padding:6px 12px}
 .copy-button:hover:not(:disabled){background:#f2e0d5;border-color:#b78378}
 .copy-status{color:#76562f}.prompt-footnote{color:#806a5b}
 .practice li>span{color:#9a7949;border-top-color:#c6a778}.practice h3{font-weight:600}
 .rights{background:#efedde;border-color:#ded7bf;border-radius:12px}
 .rights .eyebrow{color:#8c6c40}.rights-content li{color:#6d6251}.rights-content strong{color:#565b40}.rights-content li:before{background:#9c8354}
 .site-footer{border-top-color:#dfcbb5}.site-footer>span:first-child{font-weight:600}
-@media(max-width:1050px){.track-title{font-size:13px}#now-title{font-size:19px}}
-@media(max-width:760px){.track-title{font-size:15px}#now-title{font-size:23px}h1{letter-spacing:-2.3px}.prompt-card>p{font-size:12px}}
-@media(max-width:480px){h1{font-size:43px;letter-spacing:-2px}.track-title{font-size:14px}#now-title{font-size:20px}.hero-art{border-radius:10px}.prompt-card>p{font-size:11.5px}.art-label strong{line-height:1.3}.header-note{letter-spacing:.8px}}
+@media(max-width:1050px){.track-title{font-size:15.6px}#now-title{font-size:22.8px}}
+@media(max-width:760px){.track-title{font-size:18px}#now-title{font-size:27.6px}h1{letter-spacing:-2.3px}.prompt-card>p{font-size:14.4px}}
+@media(max-width:480px){h1{font-size:51.6px;letter-spacing:-2px}.track-title{font-size:16.8px}#now-title{font-size:24px}.hero-art{border-radius:10px}.prompt-card>p{font-size:13.8px}.art-label strong{line-height:1.3}.header-note{letter-spacing:.8px}}
+
+/* Typography enlarged to 120% of the warm Christmas baseline, including responsive sizes. */
